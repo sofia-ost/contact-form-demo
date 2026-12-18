@@ -1,0 +1,127 @@
+.wrapper {
+  position: relative;
+
+  & + .wrapper {
+    margin-top: 1.2rem;
+  }
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.errorLabel {
+  color: var(--color-text-secondary);
+
+  & + div > div {
+    border-color: var(--color-error);
+  }
+}
+
+.inputContainer {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 1.4rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  color: var(--color-placeholder);
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.textareaIcon {
+  top: 1.2rem;
+  transform: none;
+}
+
+.input {
+  width: 100%;
+  line-height: 120%;
+  font-size: 1.4rem;
+  height: 4.4rem;
+  padding-left: 4.8rem;
+  padding-right: 1.2rem;
+  color: var(--color-text-primary);
+  caret-color: var(--color-accent);
+  border-radius: 0.8rem;
+  transition: border-color 0.5s;
+  background-color: var(--color-white);
+  border: 0.1rem solid var(--color-border);
+
+  &::placeholder {
+    line-height: 120%;
+    font-size: 1.4rem;
+    color: var(--color-placeholder);
+  }
+
+  &:-webkit-autofill {
+    -webkit-text-fill-color: var(--color-text-primary);
+    background-color: var(--color-white) !important;
+    border: 0.1rem solid var(--color-border) !important;
+    box-shadow: 0 0 0 100rem var(--color-white) inset;
+  }
+
+  &:hover,
+  &:focus,
+  &:not(:placeholder-shown) {
+    border-color: var(--color-accent-hover);
+  }
+
+  &:focus-visible {
+    outline: 0.2rem solid var(--color-accent-outline);
+    outline-offset: 0;
+    border-color: var(--color-accent);
+  }
+
+  &.low {
+    padding-top: 0.96rem;
+    padding-bottom: 0.96rem;
+  }
+
+  &.normal {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  &.errorInput {
+    color: var(--color-error);
+    border: 0.1rem solid var(--color-error);
+  }
+}
+
+.message {
+  line-height: 1.2;
+  font-size: 1.2rem;
+  min-height: 1.6rem;
+  margin-top: 0.8rem;
+  color: var(--color-medium-gray);
+}
+
+.errorText {
+  color: var(--color-error);
+
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.input.textarea {
+  resize: none;
+  height: 8.8rem;
+  overflow-y: auto;
+  line-height: 1.8rem;
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+
+  &::placeholder {
+    line-height: 1.8rem;
+  }
+}

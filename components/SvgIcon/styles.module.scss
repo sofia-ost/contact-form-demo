@@ -1,0 +1,12 @@
+.container {
+  position: relative;
+  display: inline-block;
+  transform-origin: center center;
+  transition: color 200ms;
+
+  & > svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+}

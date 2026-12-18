@@ -1,0 +1,125 @@
+.wrapper {
+  position: relative;
+}
+
+.input {
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  line-height: 120%;
+  font-size: 1.4rem;
+  transition:
+    color 0.3s,
+    border-color 0.5s;
+  padding: 0 4.8rem 0 1.2rem;
+  height: 4.4rem;
+  color: var(--color-placeholder);
+  border-radius: 0.8rem;
+  background-color: var(--color-white);
+  border: 0.1rem solid var(--color-border);
+
+  &.hasIcon {
+    padding-left: 4.8rem;
+  }
+
+  &:focus-visible {
+    outline: 0.2rem solid var(--color-accent-outline);
+    border-color: var(--color-accent);
+  }
+
+  &:hover {
+    cursor: pointer;
+    border-color: var(--color-accent-hover);
+  }
+
+  &.active {
+    color: var(--color-text-primary);
+    border-color: var(--color-accent);
+
+    .icon {
+      transform: rotate(180deg) translateY(50%);
+    }
+  }
+
+  &.filled {
+    color: var(--color-text-primary);
+    border-color: var(--color-accent-hover);
+  }
+
+  &.invalid,
+  &.invalid:hover,
+  &.invalid.active,
+  &.invalid:focus-visible {
+    border-color: var(--color-error);
+  }
+}
+
+.inputIcon {
+  top: 50%;
+  left: 1.4rem;
+  width: 1.8rem;
+  height: 1.8rem;
+  position: absolute;
+  color: var(--color-placeholder);
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.icon {
+  top: 50%;
+  right: 1.2rem;
+  position: absolute;
+  transition: transform 0.3s;
+  transform: translateY(-50%);
+}
+
+.list {
+  z-index: 5;
+  width: 100%;
+  padding: 1.6rem;
+  margin-top: 0.4rem;
+  overflow-y: scroll;
+  position: absolute;
+  transition: opacity 0.3s;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  box-shadow: 0 1.2rem 2.4rem var(--color-shadow);
+}
+
+.hide {
+  height: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+.show {
+  opacity: 1;
+  height: auto;
+  max-height: 19.7rem;
+  visibility: visible;
+}
+
+.item {
+  list-style: none;
+}
+
+.optionButton {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  text-align: left;
+  color: var(--color-text-secondary);
+  border: 1px solid transparent;
+  border-radius: 0.6rem;
+  background: transparent;
+
+  &:hover,
+  &:focus-visible {
+    cursor: pointer;
+    color: var(--color-accent);
+    border-color: var(--color-accent-border-light);
+    background-color: var(--color-accent-background-light);
+  }
+}

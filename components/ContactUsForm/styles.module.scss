@@ -1,0 +1,86 @@
+@use "@/styles/breakpoints" as *;
+
+.form {
+  position: relative;
+  width: calc(100% - 3.2rem);
+  max-width: 60rem;
+  margin: 1.6rem auto;
+  padding: 2.4rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-radius: 1.2rem;
+  box-shadow: 0 1.2rem 3.2rem var(--color-shadow);
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 1.6rem;
+}
+
+.headingIcon {
+  flex: 0 0 4rem;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.8rem;
+}
+
+.title {
+  display: block;
+  min-height: 3.6rem;
+  margin: 0;
+  color: var(--color-heading);
+  font-family: "PPNeueMachina", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 3.6rem;
+  text-transform: none;
+}
+
+.button {
+  width: 100%;
+  margin-left: auto;
+  margin-top: 2.4rem;
+  border-radius: 0.8rem;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  box-shadow: 0 0.6rem 1.2rem var(--color-accent-shadow);
+
+  @include media-sm {
+    max-width: 33.5rem;
+  }
+
+  @include media-max {
+    margin-top: 2rem;
+    max-width: none;
+  }
+}
+
+.submissionMessage {
+  gap: 1.2rem;
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  margin-top: 2.4rem;
+  padding: 1.6rem;
+  font-size: 1.6rem;
+  border-radius: 0.8rem;
+}
+
+.submissionIcon {
+  flex: 0 0 2.4rem;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+
+.successMessage {
+  color: var(--color-success);
+  background-color: var(--color-success-background);
+}
+
+.errorMessage {
+  color: var(--color-error);
+  background-color: var(--color-error-background);
+}
